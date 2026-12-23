@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { useAuth } from '../context/api/api/autContext';
+import { useAuth } from '../context/api/autContext';
 import { eventsAPI, getErrorMessage } from '../services/api';
 
 function formatEventDate(isoDate) {
