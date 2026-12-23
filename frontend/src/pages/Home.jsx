@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../context/api/api/autContext';
 import { eventsAPI, getErrorMessage } from '../services/api';
 
 function formatEventDate(isoDate) {
@@ -274,11 +274,10 @@ export default function Home() {
                   <div className="mt-6">
                     <Link
                       to={`/events/${event._id}`}
-                      className={`inline-flex w-full items-center justify-center rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors ${
-                        isSoldOut
-                          ? 'border border-slate-200 bg-slate-100 text-slate-600 hover:bg-slate-200'
-                          : 'bg-indigo-600 text-white hover:bg-indigo-700'
-                      }`}
+                      className={`inline-flex w-full items-center justify-center rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors ${isSoldOut
+                        ? 'border border-slate-200 bg-slate-100 text-slate-600 hover:bg-slate-200'
+                        : 'bg-indigo-600 text-white hover:bg-indigo-700'
+                        }`}
                     >
                       {isSoldOut ? 'View Details' : 'View & Book'}
                     </Link>
