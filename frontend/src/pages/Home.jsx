@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { useAuth } from '../context/api/autContext';
-import { eventsAPI, getErrorMessage } from '../services/api';
+import { useAuth } from '../context/AuthContext'; import { eventsAPI, getErrorMessage } from '../services/api';
 
 function formatEventDate(isoDate) {
   return new Date(isoDate).toLocaleDateString('en-US', {
