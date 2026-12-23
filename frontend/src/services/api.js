@@ -60,9 +60,9 @@ export const authAPI = {
 
 // Event endpoints
 export const eventsAPI = {
-  getAll: () => api.get('/events'),
-  getById: (id) => api.get(`/events/${id}`),
-  create: (payload) => api.post('/events', payload),
+  getAll: () => api.get('/api/events'),
+  getById: (id) => api.get(`/api/events/${id}`),
+  create: (payload) => api.post('/api/events', payload),
 };
 
 // Booking endpoints
